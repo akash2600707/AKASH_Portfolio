@@ -6,7 +6,11 @@ A personal portfolio for my professional background, learning projects and techn
 
 ## About me
 
-MCA graduate based in Chennai, India. My experience includes enterprise desktop support, self-employed e-commerce operations at SEISZN, and a remote web development internship. My GitHub projects include personal demos and course-based exercises. I also have personal FDM 3D printing experience using an Elegoo Neptune 4 Plus.
+MCA graduate based in Chennai, India. My experience includes enterprise desktop support, self-employed e-commerce operations at SEISZN, and a remote web development internship. My freelance work includes a hotel website project for Orange Residency OMR. My GitHub projects include personal demos and course-based exercises. I also have personal FDM 3D printing experience using an Elegoo Neptune 4 Plus.
+
+## Selected client work
+
+- [Orange Residency OMR](https://orangeresidencyomr.com/) — freelance hotel website project. The live site includes room information, a gallery, services, nearby attractions, and contact and payment information.
 
 ## Features
 
