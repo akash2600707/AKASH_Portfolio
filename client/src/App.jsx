@@ -53,54 +53,55 @@ function TiltCard({ children, style = {}, className = '' }) {
 
 /* ── Data ── */
 const SKILLS = {
-  Frontend:  ['React', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Bootstrap', 'Responsive Design', 'Cross-browser Compat.'],
-  Backend:   ['Node.js', 'Express.js', 'MongoDB', 'REST APIs', 'EJS Templating', 'Authentication', 'CRUD', 'Web Security'],
-  Ecommerce: ['Shopify Architecture', 'Theme Customisation', 'Shopify Integrations', 'Analytics Tracking', 'D2C Brand Ops', 'Fulfilment Workflows', 'Digital Marketing Ops', 'Git / GitHub'],
-  Other:     ['IT Troubleshooting', 'Hardware Support', 'Network Diagnostics', 'Three.js', 'UX Optimisation', 'CAD (Beginner)', 'Data Science Basics', 'Digital Workflows'],
+  'IT Support': ['Windows OS', 'Hardware & Software Troubleshooting', 'Network Connectivity', 'Printer & Scanner Support', 'Remote Support', 'Incident Management', 'Active Directory (Basic)'],
+  'E-commerce Operations': ['Shopify Product Listings', 'Meesho Catalogs', 'SKU & Variant Management', 'Bulk Upload Spreadsheets', 'Inventory Records', 'Listing Quality Checks'],
+  'Web Development (Projects)': ['React', 'JavaScript', 'HTML5', 'CSS3', 'Node.js', 'Express.js', 'MongoDB', 'REST APIs', 'EJS', 'Git / GitHub', 'Next.js (Project Exposure)'],
+  '3D Printing (Personal)': ['FDM 3D Printing', 'Elegoo Neptune 4 Plus', 'Personal Printer Operation', 'Additive Manufacturing Interest'],
 };
 
 const REPOS = [
-  { name: 'AKASH_Portfolio', desc: 'Personal portfolio — HTML, CSS, Vanilla JS, Three.js particle background, custom cursor.', lang: 'HTML', url: 'https://github.com/akash2600707/AKASH_Portfolio', tags: ['HTML5','CSS3','JavaScript','Three.js'] },
-  { name: 'Blog-App',        desc: 'Full-stack blog with Node.js, Express, MongoDB. Create, read, update, delete posts with EJS templates.', lang: 'EJS', url: 'https://github.com/akash2600707/Blog-App', tags: ['Node.js','Express','MongoDB','EJS'] },
-  { name: 'Weather-App',     desc: 'Real-time weather app built in React — city search, live API data, dynamic icons, responsive UI.', lang: 'JavaScript', url: 'https://github.com/akash2600707/Weather-App', tags: ['React','REST API','JavaScript'] },
-  { name: 'TODO-LIST-APP',   desc: 'React task manager — add, edit, delete, filter, complete tasks with smooth state transitions.', lang: 'JavaScript', url: 'https://github.com/akash2600707/TODO-LIST-APP', tags: ['React','Hooks','CSS3'] },
-  { name: 'Simon-Game',      desc: 'Classic Simon memory game with jQuery — colour sequences, sound feedback, difficulty scaling.', lang: 'JavaScript', url: 'https://github.com/akash2600707/Simon-Game', tags: ['JavaScript','jQuery','HTML5 Audio'] },
-  { name: 'Dum-Kit',         desc: 'Interactive drum kit — play sounds via keyboard or click with animated button feedback.', lang: 'JavaScript', url: 'https://github.com/akash2600707/Dum-Kit', tags: ['JavaScript','DOM Events','CSS3'] },
-  { name: 'spacex',          desc: 'SpaceX-inspired responsive landing page — clean layout, brand aesthetics, CSS composition.', lang: 'HTML', url: 'https://github.com/akash2600707/spacex', tags: ['HTML5','CSS3','Responsive'] },
+  { name: '3d-printer-monitor', desc: 'React-based simulation prototype for 3D printer telemetry charts and history. Simulated data only; no live hardware connection.', lang: 'JavaScript', url: 'https://github.com/akash2600707/3d-printer-monitor', tags: ['React','Telemetry','Simulation'] },
+  { name: 'AKASH_Portfolio', desc: 'Personal portfolio built with React, Vite, Express and Three.js. Includes animated sections and GitHub repository links.', lang: 'JavaScript', url: 'https://github.com/akash2600707/AKASH_Portfolio', tags: ['React','Vite','Express','Three.js'] },
+  { name: 'Blog-App',        desc: 'Personal full-stack blog demo with Node.js, Express, MongoDB and EJS; practises authentication and blog-post CRUD.', lang: 'EJS', url: 'https://github.com/akash2600707/Blog-App', tags: ['Node.js','Express','MongoDB','EJS'] },
+  { name: 'Weather-App',     desc: 'Personal React weather demo using a third-party API, weather details and unit conversion.', lang: 'JavaScript', url: 'https://github.com/akash2600707/Weather-App', tags: ['React','REST API','JavaScript'] },
+  { name: 'TODO-LIST-APP',   desc: 'Tutorial-inspired React learning project for adding, editing, deleting, filtering and completing tasks.', lang: 'JavaScript', url: 'https://github.com/akash2600707/TODO-LIST-APP', tags: ['React','Hooks','CSS3'] },
+  { name: 'Simon-Game',      desc: 'Course exercise in JavaScript and jQuery implementing the Simon memory game.', lang: 'JavaScript', url: 'https://github.com/akash2600707/Simon-Game', tags: ['JavaScript','jQuery','HTML5 Audio'] },
+  { name: 'Dum-Kit',         desc: 'Course exercise practising DOM events, keyboard input and interactive feedback.', lang: 'JavaScript', url: 'https://github.com/akash2600707/Dum-Kit', tags: ['JavaScript','DOM Events','CSS3'] },
+  { name: 'spacex',          desc: 'SpaceX-inspired practice landing page exploring HTML and CSS layouts.', lang: 'HTML', url: 'https://github.com/akash2600707/spacex', tags: ['HTML5','CSS3','Responsive'] },
 ];
 
 const EXPERIENCE = [
   {
-    role:    'Co-founder & Ecommerce Technical Specialist',
+    role:    'E-commerce Operations Specialist (Self-employed)',
     company: 'SEISZN — Chennai',
     date:    'Sep 2025 — Present',
     current: true,
     bullets: [
-      'Architected and manage Shopify ecommerce infrastructure from the ground up',
-      'Developed custom themes and third-party integrations for the brand',
-      'Built analytics pipelines and digital marketing workflows',
-      'Managed fulfilment, content ops, and store performance optimisation',
+      'Manage product listings, images, descriptions, measurements, size-colour variants, pricing and stock records',
+      'Worked with Shopify trial stores for under one year and Meesho seller catalogues',
+      'Prepared bulk catalogue and inventory spreadsheets covering 44 SKUs',
+      'Maintain SKU mapping, listing quality checks and inventory workflows',
     ],
-    tags: ['Shopify','Theme Dev','Analytics','D2C','Digital Marketing','Operations'],
+    tags: ['Shopify','Meesho','Catalogues','SKU Management','Inventory'],
   },
   {
     role:    'Desktop Support Engineer',
-    company: 'Progressive Infovision · IndusInd Bank — Chennai',
+    company: 'Progressive Infovision Pvt. Ltd. · Client: IndusInd Bank Contact Centre',
     date:    'Dec 2024 — Aug 2025',
     bullets: [
-      'Hardware and software support for 100+ users in a banking environment',
-      'Diagnosed and resolved complex system and network issues',
-      'Collaborated with remote IT and vendor teams for escalated issues',
+      'Supported Windows desktops, hardware, software, printers and VPN and network connectivity in a banking contact centre',
+      'Handled onsite and remote support, tracked incidents and coordinated infrastructure escalations',
+      'Assisted with basic Active Directory user and access support',
     ],
     tags: ['IT Support','Hardware','Networking','Troubleshooting'],
   },
   {
     role:    'Web Developer Intern',
-    company: 'Abilitt — Bangalore (Remote)',
+    company: 'Abilitt Technologies (Remote)',
     date:    'Jul 2022 — Dec 2022',
     bullets: [
-      'Delivered frontend features and UI improvements to production web apps',
-      'Supported ongoing projects across multiple tech stacks',
+      'Built responsive web pages using HTML, CSS and JavaScript',
+      'Assisted with implementation, functional testing and bug fixes as part of a remote team',
     ],
     tags: ['HTML/CSS','JavaScript','Frontend','UI Dev'],
   },
@@ -193,7 +194,7 @@ function Nav({ active }) {
    HERO
 ═══════════════════════════ */
 function Hero() {
-  const chips = ['React', 'Node.js', 'MongoDB', 'Shopify', 'Express.js', 'SEISZN'];
+  const chips = ['IT Support', 'Shopify', 'Meesho', 'React', 'Node.js', 'Personal FDM Printing'];
   return (
     <section id="hero" style={{ position: 'relative', minHeight: '100vh', display: 'grid', gridTemplateColumns: '1fr 1fr', alignItems: 'center', paddingTop: 88, overflow: 'hidden', zIndex: 1 }}>
       {/* 3D Background — lazy loaded */}
@@ -212,7 +213,7 @@ function Hero() {
           initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.4, duration: 0.6 }}
         >
           <span style={{ display: 'inline-block', width: 28, height: 1, background: 'var(--cyan)' }} />
-          Full Stack Developer & Co-Founder
+          MCA Graduate · IT & E-commerce
         </motion.div>
 
         <motion.h1
@@ -226,8 +227,7 @@ function Hero() {
           style={{ fontSize: 'clamp(14px,1.6vw,19px)', fontWeight: 600, color: 'var(--muted)', marginBottom: 28, lineHeight: 1.55, maxWidth: 460 }}
           initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.7, duration: 0.6 }}
         >
-          Building <strong style={{ color: 'var(--text)' }}>production web systems</strong> and{' '}
-          <strong style={{ color: 'var(--text)' }}>Shopify ecommerce infrastructure</strong> — MERN stack to digital-first brands.
+          Hands-on experience in <strong style={{ color: 'var(--text)' }}>desktop support and e-commerce operations</strong>, with web development projects and personal FDM 3D printing experience.
         </motion.p>
 
         <motion.div
@@ -266,9 +266,9 @@ function Hero() {
       {/* Right: decorative floating tags */}
       <div style={{ position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '100vh' }}>
         {[
-          { text: 'MERN Stack', color: 'var(--cyan)', border: 'rgba(0,212,255,.3)', top: '22%', left: '10%', delay: 0 },
-          { text: 'Shopify Expert', color: 'var(--amber)', border: 'rgba(255,171,64,.3)', top: '38%', right: '5%', delay: 1.5 },
-          { text: 'Co-Founder · SEISZN', color: 'var(--green)', border: 'rgba(0,229,160,.3)', bottom: '32%', left: '8%', delay: 3 },
+          { text: 'Web Projects', color: 'var(--cyan)', border: 'rgba(0,212,255,.3)', top: '22%', left: '10%', delay: 0 },
+          { text: 'E-commerce Ops', color: 'var(--amber)', border: 'rgba(255,171,64,.3)', top: '38%', right: '5%', delay: 1.5 },
+          { text: 'IT Support', color: 'var(--green)', border: 'rgba(0,229,160,.3)', bottom: '32%', left: '8%', delay: 3 },
         ].map(({ text, color, border, delay, ...pos }) => (
           <motion.div
             key={text}
@@ -312,13 +312,13 @@ function Hero() {
 function About() {
   const infoRows = [
     { ico: '📍', lbl: 'Location',  val: 'Chennai, Tamil Nadu, India' },
-    { ico: '📧', lbl: 'Email',     val: 'akash2600707@gmail.com', href: 'mailto:akash2600707@gmail.com' },
+    { ico: '📧', lbl: 'Email',     val: 'akashramesh2607@gmail.com', href: 'mailto:akashramesh2607@gmail.com' },
     { ico: '🌐', lbl: 'Portfolio', val: 'akashr.is-a.dev', href: 'https://akashr.is-a.dev' },
     { ico: '💼', lbl: 'LinkedIn',  val: 'linkedin.com/in/akashr26', href: 'https://linkedin.com/in/akashr26' },
     { ico: '🐙', lbl: 'GitHub',    val: 'github.com/akash2600707', href: 'https://github.com/akash2600707' },
     { ico: '🌍', lbl: 'Languages', val: 'Tamil · English · Spanish (Beginner)' },
   ];
-  const stats = [{ n: '3+', l: 'Years Building' }, { n: '8.8', l: 'MCA CGPA' }, { n: '7', l: 'GitHub Repos' }];
+  const stats = [{ n: '8', l: 'Months IT Support' }, { n: '8.8', l: 'MCA CGPA' }, { n: '44', l: 'Catalogued SKUs' }];
 
   return (
     <section id="about" style={{ background: 'linear-gradient(180deg,transparent,rgba(0,212,255,.018),transparent)', position: 'relative', zIndex: 2 }}>
@@ -331,9 +331,9 @@ function About() {
               <div style={{ ...S.glass, marginBottom: 24 }}>
                 <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 1, background: 'linear-gradient(90deg,transparent,var(--cyan),transparent)' }} />
                 {[
-                  <>I'm a <span style={{ color: '#fff', fontWeight: 700 }}>Full Stack Web Developer and Ecommerce Technical Specialist</span> based in <span style={{ color: 'var(--cyan)', fontWeight: 700 }}>Chennai, Tamil Nadu</span> — building and shipping real products on the MERN stack and Shopify ecosystem.</>,
-                  <>As co-founder of <span style={{ color: '#fff', fontWeight: 700 }}>SEISZN</span>, I architect the entire ecommerce infrastructure — custom Shopify themes to analytics pipelines. Before that, I supported <span style={{ color: '#fff', fontWeight: 700 }}>100+ users</span> as a Desktop Support Engineer at IndusInd Bank.</>,
-                  <>I care about <span style={{ color: 'var(--cyan)', fontWeight: 700 }}>practical problem solving</span>, shipping things that work, and continuously improving user experience through hands-on implementation.</>,
+                  <>I'm an <span style={{ color: '#fff', fontWeight: 700 }}>MCA graduate</span> based in <span style={{ color: 'var(--cyan)', fontWeight: 700 }}>Chennai, Tamil Nadu</span> with professional desktop support experience, e-commerce operations experience and personal web development projects.</>,
+                  <>Through my self-employed apparel venture <span style={{ color: '#fff', fontWeight: 700 }}>SEISZN</span>, I've worked with Shopify and Meesho product catalogues, SKU records and inventory. Previously I worked at Progressive Infovision as a Desktop Support Engineer for its IndusInd Bank contact-centre client.</>,
+                  <>I'm seeking remote IT support, e-commerce operations or junior web development roles, and am open to entry-level 3D printing technician or machine operator opportunities in Chennai and Coimbatore. I enjoy <span style={{ color: 'var(--cyan)', fontWeight: 700 }}>practical problem solving</span> and continuous learning.</>,
                 ].map((txt, i) => (
                   <p key={i} style={{ fontSize: 14, lineHeight: 1.9, color: 'var(--muted)', marginBottom: 14 }}>{txt}</p>
                 ))}
@@ -352,9 +352,9 @@ function About() {
                 <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 1, background: 'linear-gradient(90deg,transparent,var(--green),transparent)' }} />
                 <div style={{ fontFamily: 'var(--mono)', fontSize: 9, letterSpacing: '.3em', textTransform: 'uppercase', color: 'var(--green)', marginBottom: 8 }}>★ Currently Active</div>
                 <div style={{ fontFamily: 'var(--font)', fontSize: 22, fontWeight: 800, color: '#fff', marginBottom: 7 }}>SEISZN</div>
-                <p style={{ fontSize: 13, color: 'var(--muted)', lineHeight: 1.8, marginBottom: 14 }}>Co-founded and built the full Shopify ecommerce infrastructure for SEISZN — a D2C brand launched from Chennai, handling everything from store architecture to fulfilment ops.</p>
+                <p style={{ fontSize: 13, color: 'var(--muted)', lineHeight: 1.8, marginBottom: 14 }}>Self-employed apparel venture in Chennai. I manage catalogue listings, SKU tracking, variant mapping, inventory and listing quality checks using Shopify and Meesho.</p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-                  {['Shopify','D2C','Brand Strategy','Analytics','Operations'].map(t => (
+                  {['Shopify','Meesho','Catalogue','Inventory','Operations'].map(t => (
                     <span key={t} style={{ fontFamily: 'var(--mono)', fontSize: 9, letterSpacing: '.1em', textTransform: 'uppercase', padding: '4px 11px', border: '1px solid rgba(0,229,160,.4)', color: 'var(--green)' }}>{t}</span>
                   ))}
                 </div>
@@ -442,7 +442,7 @@ function Skills() {
     <section id="skills" style={{ position: 'relative', zIndex: 2 }}>
       <div style={S.si}>
         <Reveal><div style={S.secLabel}><span style={{ width: 24, height: 1, background: 'var(--cyan)', display:'inline-block' }}/> Skills</div></Reveal>
-        <Reveal delay={0.1}><h2 style={S.secTitle}>Technical Stack</h2></Reveal>
+        <Reveal delay={0.1}><h2 style={S.secTitle}>Skills & Tools</h2></Reveal>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2,1fr)', gap: 28 }}>
           {Object.entries(SKILLS).map(([group, items], gi) => (
             <Reveal key={group} delay={gi * 0.08}>
@@ -500,7 +500,7 @@ function Projects() {
     <section id="projects" style={{ background: 'linear-gradient(180deg,transparent,rgba(0,212,255,.018),transparent)', position: 'relative', zIndex: 2 }}>
       <div style={S.si}>
         <Reveal><div style={S.secLabel}><span style={{ width: 24, height: 1, background: 'var(--cyan)', display:'inline-block' }}/> Projects</div></Reveal>
-        <Reveal delay={0.1}><h2 style={S.secTitle}>Things I've Built</h2></Reveal>
+        <Reveal delay={0.1}><h2 style={S.secTitle}>Selected Personal & Learning Projects</h2></Reveal>
 
         {loading && <div style={{ fontFamily: 'var(--mono)', fontSize: 10, color: 'var(--dim)', letterSpacing: '.2em', marginBottom: 40 }}>Fetching repos...</div>}
 
@@ -574,13 +574,13 @@ function Interests() {
           <Reveal>
             <div style={{ padding: 36, border: '1px solid rgba(255,171,64,.2)', background: 'rgba(255,171,64,.02)', position: 'relative', overflow: 'hidden' }}>
               <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 1, background: 'linear-gradient(90deg,transparent,var(--amber),transparent)' }} />
-              <span style={{ display: 'inline-block', fontFamily: 'var(--mono)', fontSize: 9, letterSpacing: '.3em', textTransform: 'uppercase', color: 'var(--amber)', padding: '4px 12px', border: '1px solid rgba(255,171,64,.35)', background: 'rgba(255,171,64,.05)', marginBottom: 16 }}>Personal Interest</span>
+              <span style={{ display: 'inline-block', fontFamily: 'var(--mono)', fontSize: 9, letterSpacing: '.3em', textTransform: 'uppercase', color: 'var(--amber)', padding: '4px 12px', border: '1px solid rgba(255,171,64,.35)', background: 'rgba(255,171,64,.05)', marginBottom: 16 }}>Personal FDM Experience</span>
               <div style={{ fontFamily: 'var(--font)', fontSize: 26, fontWeight: 800, color: '#fff', marginBottom: 12 }}>3D Printing & Additive Manufacturing</div>
-              <p style={{ fontSize: 13, color: 'var(--muted)', lineHeight: 1.9, marginBottom: 20 }}>Exploring FDM printing fundamentals, CAD modelling, and IoT integration — there's something endlessly satisfying about turning a digital model into a physical object.</p>
+              <p style={{ fontSize: 13, color: 'var(--muted)', lineHeight: 1.9, marginBottom: 20 }}>I own an Elegoo Neptune 4 Plus FDM printer and have personal hands-on printing experience. I'm interested in learning industrial printer operation, material handling, maintenance, finishing and quality control in an entry-level role.</p>
               {[
                 { ico: '🖨️', lbl: 'Process',  val: 'FDM (Fused Deposition Modelling)' },
-                { ico: '📐', lbl: 'CAD Tools', val: 'Tinkercad · Fusion 360 exploration' },
-                { ico: '🤖', lbl: 'Interests', val: 'IoT Integration · AI-assisted design' },
+                { ico: '📐', lbl: 'Printer', val: 'Elegoo Neptune 4 Plus' },
+                { ico: '🤖', lbl: 'Learning Goals', val: 'Machine maintenance · materials · print quality' },
               ].map(({ ico, lbl, val }) => (
                 <motion.div key={lbl} style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '10px 14px', border: '1px solid rgba(255,171,64,.1)', background: 'rgba(255,171,64,.02)', marginBottom: 10 }} whileHover={{ borderColor: 'rgba(255,171,64,.35)' }}>
                   <span style={{ fontSize: 14, flexShrink: 0 }}>{ico}</span>
@@ -613,7 +613,7 @@ function Interests() {
    EDUCATION
 ═══════════════════════════ */
 function Education() {
-  const certs = ['Web Development Bootcamp — Dr. Angela Yu', 'Digital Marketing & Ecommerce Foundation', 'Responsive Web Design — freeCodeCamp', 'Hardware & Networking — NIIT Limited', 'Data Science for Beginners — Nasscom FutureSkills'];
+  const certs = ['Web Development Certification', 'Responsive Web Design — freeCodeCamp', 'Hardware & Networking — NIIT Limited'];
   return (
     <section id="education" style={{ position: 'relative', zIndex: 2 }}>
       <div style={S.si}>
@@ -700,10 +700,10 @@ function Contact() {
         <div style={{ display: 'grid', gridTemplateColumns: '1.2fr 1fr', gap: 60, alignItems: 'start' }}>
           <div>
             <Reveal><h2 style={{ ...S.secTitle, marginBottom: 20 }}>Let's build<br/>something <span style={{ color: 'var(--cyan)' }}>real</span></h2></Reveal>
-            <Reveal delay={0.1}><p style={{ fontSize: 14, color: 'var(--muted)', lineHeight: 1.9, marginBottom: 36 }}>Whether you need a full-stack developer, Shopify expertise, or want to talk ecommerce strategy — I'm open to projects, collaborations, and opportunities.</p></Reveal>
+            <Reveal delay={0.1}><p style={{ fontSize: 14, color: 'var(--muted)', lineHeight: 1.9, marginBottom: 36 }}>I'm open to remote IT support, e-commerce operations and junior web development roles, as well as entry-level 3D printing technician or machine operator opportunities in Chennai and Coimbatore.</p></Reveal>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
               {[
-                { ico: '📧', lbl: 'Email',    val: 'akash2600707@gmail.com', href: 'mailto:akash2600707@gmail.com' },
+                { ico: '📧', lbl: 'Email',    val: 'akashramesh2607@gmail.com', href: 'mailto:akashramesh2607@gmail.com' },
                 { ico: '💼', lbl: 'LinkedIn', val: 'linkedin.com/in/akashr26', href: 'https://linkedin.com/in/akashr26' },
                 { ico: '🐙', lbl: 'GitHub',   val: 'github.com/akash2600707', href: 'https://github.com/akash2600707' },
                 { ico: '📞', lbl: 'Phone',    val: '+91 7200627262', href: 'tel:+917200627262' },
@@ -790,9 +790,9 @@ function Contact() {
 function Footer() {
   return (
     <footer style={{ position: 'relative', zIndex: 2, borderTop: '1px solid var(--border)', padding: '28px 56px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: 'rgba(4,8,16,.9)' }}>
-      <span style={{ fontFamily: 'var(--mono)', fontSize: 9, color: 'var(--dim)', letterSpacing: '.14em', textTransform: 'uppercase' }}>© 2025 Akash Ramesh — Chennai, India</span>
+      <span style={{ fontFamily: 'var(--mono)', fontSize: 9, color: 'var(--dim)', letterSpacing: '.14em', textTransform: 'uppercase' }}>© {new Date().getFullYear()} Akash Ramesh — Chennai, India</span>
       <div style={{ display: 'flex', gap: 24 }}>
-        {[['LinkedIn','https://linkedin.com/in/akashr26'],['GitHub','https://github.com/akash2600707'],['Email','mailto:akash2600707@gmail.com']].map(([label, href]) => (
+        {[['LinkedIn','https://linkedin.com/in/akashr26'],['GitHub','https://github.com/akash2600707'],['Email','mailto:akashramesh2607@gmail.com']].map(([label, href]) => (
           <motion.a key={label} href={href} target="_blank" rel="noreferrer" style={{ fontFamily: 'var(--mono)', fontSize: 9, color: 'var(--dim)', letterSpacing: '.14em', textTransform: 'uppercase', textDecoration: 'none' }} whileHover={{ color: 'var(--cyan)' }}>
             {label}
           </motion.a>
