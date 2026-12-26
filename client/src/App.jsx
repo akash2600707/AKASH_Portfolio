@@ -60,6 +60,7 @@ const SKILLS = {
 };
 
 const REPOS = [
+  { name: 'Orange Residency OMR', desc: 'Freelance website project for a hospitality client. The live hotel website presents rooms, a gallery, services, nearby attractions, and contact and payment information.', url: 'https://orangeresidencyomr.com/', tags: ['Freelance','Client Work','Hospitality Website'], clientWork: true },
   { name: '3d-printer-monitor', desc: 'React-based simulation prototype for 3D printer telemetry charts and history. Simulated data only; no live hardware connection.', lang: 'JavaScript', url: 'https://github.com/akash2600707/3d-printer-monitor', tags: ['React','Telemetry','Simulation'] },
   { name: 'AKASH_Portfolio', desc: 'Personal portfolio built with React, Vite, Express and Three.js. Includes animated sections and GitHub repository links.', lang: 'JavaScript', url: 'https://github.com/akash2600707/AKASH_Portfolio', tags: ['React','Vite','Express','Three.js'] },
   { name: 'Blog-App',        desc: 'Personal full-stack blog demo with Node.js, Express, MongoDB and EJS; practises authentication and blog-post CRUD.', lang: 'EJS', url: 'https://github.com/akash2600707/Blog-App', tags: ['Node.js','Express','MongoDB','EJS'] },
@@ -227,7 +228,7 @@ function Hero() {
           style={{ fontSize: 'clamp(14px,1.6vw,19px)', fontWeight: 600, color: 'var(--muted)', marginBottom: 28, lineHeight: 1.55, maxWidth: 460 }}
           initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.7, duration: 0.6 }}
         >
-          Hands-on experience in <strong style={{ color: 'var(--text)' }}>desktop support and e-commerce operations</strong>, with web development projects and personal FDM 3D printing experience.
+          Hands-on experience in <strong style={{ color: 'var(--text)' }}>desktop support and e-commerce operations</strong>, with freelance and personal web development projects and personal FDM 3D printing experience.
         </motion.p>
 
         <motion.div
@@ -331,7 +332,7 @@ function About() {
               <div style={{ ...S.glass, marginBottom: 24 }}>
                 <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 1, background: 'linear-gradient(90deg,transparent,var(--cyan),transparent)' }} />
                 {[
-                  <>I'm an <span style={{ color: '#fff', fontWeight: 700 }}>MCA graduate</span> based in <span style={{ color: 'var(--cyan)', fontWeight: 700 }}>Chennai, Tamil Nadu</span> with professional desktop support experience, e-commerce operations experience and personal web development projects.</>,
+                  <>I'm an <span style={{ color: '#fff', fontWeight: 700 }}>MCA graduate</span> based in <span style={{ color: 'var(--cyan)', fontWeight: 700 }}>Chennai, Tamil Nadu</span> with professional desktop support experience, e-commerce operations experience, freelance website work and personal web development projects.</>,
                   <>Through my self-employed apparel venture <span style={{ color: '#fff', fontWeight: 700 }}>SEISZN</span>, I've worked with Shopify and Meesho product catalogues, SKU records and inventory. Previously I worked at Progressive Infovision as a Desktop Support Engineer for its IndusInd Bank contact-centre client.</>,
                   <>I'm seeking remote IT support, e-commerce operations or junior web development roles, and am open to entry-level 3D printing technician or machine operator opportunities in Chennai and Coimbatore. I enjoy <span style={{ color: 'var(--cyan)', fontWeight: 700 }}>practical problem solving</span> and continuous learning.</>,
                 ].map((txt, i) => (
@@ -500,12 +501,12 @@ function Projects() {
     <section id="projects" style={{ background: 'linear-gradient(180deg,transparent,rgba(0,212,255,.018),transparent)', position: 'relative', zIndex: 2 }}>
       <div style={S.si}>
         <Reveal><div style={S.secLabel}><span style={{ width: 24, height: 1, background: 'var(--cyan)', display:'inline-block' }}/> Projects</div></Reveal>
-        <Reveal delay={0.1}><h2 style={S.secTitle}>Selected Personal & Learning Projects</h2></Reveal>
+        <Reveal delay={0.1}><h2 style={S.secTitle}>Selected Client, Personal & Learning Projects</h2></Reveal>
 
         {loading && <div style={{ fontFamily: 'var(--mono)', fontSize: 10, color: 'var(--dim)', letterSpacing: '.2em', marginBottom: 40 }}>Fetching repos...</div>}
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2,1fr)', gap: 20 }}>
-          {merged.map(({ name, desc, url, tags, stars }, i) => (
+          {merged.map(({ name, desc, url, tags, stars, clientWork }, i) => (
             <Reveal key={name} delay={i * 0.07}>
               <TiltCard
                 style={{
@@ -516,6 +517,7 @@ function Projects() {
                 <motion.div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 2, background: 'linear-gradient(90deg,var(--cyan),var(--amber)', scaleX: 0, transformOrigin: 'left' }} whileHover={{ scaleX: 1 }} transition={{ duration: 0.5 }} />
                 <div style={{ fontFamily: 'var(--mono)', fontSize: 9, letterSpacing: '.25em', color: 'var(--dim)', marginBottom: 14 }}>
                   {String(i + 1).padStart(2, '0')}
+                  {clientWork && <span style={{ marginLeft: 10, color: 'var(--green)' }}>FREELANCE WEBSITE PROJECT</span>}
                   {stars > 0 && <span style={{ marginLeft: 10, color: 'var(--amber)' }}>★ {stars}</span>}
                 </div>
                 <a href={url} target="_blank" rel="noreferrer" style={{ position: 'absolute', top: 28, right: 28, fontFamily: 'var(--mono)', fontSize: 11, color: 'var(--dim)', textDecoration: 'none', display: 'block' }}>
@@ -527,8 +529,8 @@ function Projects() {
                   {tags.map(t => <span key={t} style={{ fontFamily: 'var(--mono)', fontSize: 9, letterSpacing: '.09em', padding: '4px 11px', border: '1px solid var(--border)', color: 'var(--dim)' }}>{t}</span>)}
                 </div>
                 <a href={url} target="_blank" rel="noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, fontFamily: 'var(--mono)', fontSize: 10, color: 'var(--dim)', textDecoration: 'none', borderTop: '1px solid var(--border)', paddingTop: 14, width: '100%', transition: 'color .3s' }}>
-                  <svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-                  github.com/akash2600707/{name}
+                  {clientWork ? <span aria-hidden="true">↗</span> : <svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>}
+                  {clientWork ? 'Visit live website' : `github.com/akash2600707/${name}`}
                 </a>
               </TiltCard>
             </Reveal>
